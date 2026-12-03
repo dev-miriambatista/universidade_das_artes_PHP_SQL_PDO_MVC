@@ -1,0 +1,64 @@
+/* Página de busca e resultados. */
+
+/* ================================================================
+   9. Busca
+   ================================================================ */
+
+.busca-contagem {
+    color: var(--cinza-texto);
+    margin-bottom: 1.25rem;
+}
+
+.busca-grade {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+}
+
+.busca-card {
+    align-items: center;
+    background: #fff;
+    border: 1px solid var(--linha);
+    border-radius: 1rem;
+    box-shadow: 0 0.4rem 1.2rem var(--sombra-suave);
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 6.5rem 1fr;
+    padding: 1rem;
+}
+
+.busca-card img {
+    background: var(--cinza-superficie);
+    border-radius: 0.65rem;
+    height: 7.5rem;
+    object-fit: cover;
+    object-position: center 28%;
+    width: 6.5rem;
+}
+
+.busca-card h2 {
+    font-size: 1.2rem;
+    margin: 0.1rem 0 0.35rem;
+}
+
+.busca-card .sobretitulo {
+    font-size: 0.68rem;
+}
+
+.busca-card p:not(.sobretitulo) {
+    color: var(--cinza-texto);
+    font-size: 0.88rem;
+}
+
+.busca-card a {
+    color: var(--cobalto);
+    display: inline-block;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    text-decoration: none;
+}
+
+.busca-card a:hover {
+    text-decoration: underline;
+}
+

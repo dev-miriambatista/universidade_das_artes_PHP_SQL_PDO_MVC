@@ -1,0 +1,167 @@
+/* Página de professores e página de contato. */
+
+/* ================================================================
+   7. Professores e contato
+   ================================================================ */
+
+.professores-secao {
+    padding-block: 0.75rem;
+}
+
+.professores-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow: visible;
+}
+
+.professor-card {
+    background: #fff;
+    border: 1px solid var(--linha);
+    border-radius: 0.6rem;
+    display: grid;
+    grid-template-columns: minmax(5rem, 36%) 1fr;
+    overflow: hidden;
+}
+
+.professor-card:nth-child(3n + 2) {
+    border-top: 4px solid var(--acafrao);
+}
+
+.professor-card:nth-child(3n + 3) {
+    border-top: 4px solid var(--vermelho);
+}
+
+.professor-card img {
+    display: block;
+    height: 100%;
+    min-height: 12rem;
+    object-fit: cover;
+    object-position: center 28%;
+    width: 100%;
+}
+
+.professor-conteudo {
+    padding: 0.65rem;
+}
+
+.professor-conteudo h2 {
+    font-size: 1.2rem;
+    margin: 0.25rem 0;
+}
+
+.professor-conteudo > p:not(.professor-curso):not(.professor-trajetoria):not(.professor-depoimento) {
+    font-size: 0.82rem;
+    line-height: 1.35;
+}
+
+.professor-curso {
+    color: var(--cobalto);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.professor-trajetoria,
+.professor-depoimento {
+    color: var(--cinza-texto);
+}
+
+.professor-depoimento {
+    border-top: 1px solid var(--linha);
+    font-style: italic;
+    margin-top: 1rem;
+    padding-top: 1rem;
+}
+
+.contato-conteudo {
+    padding-block: 4rem;
+}
+
+.contato-dados {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.contato-dados article {
+    border-left: 4px solid var(--cobalto);
+    padding-left: 1rem;
+}
+
+.contato-dados article:nth-child(2) {
+    border-color: var(--acafrao);
+}
+
+.contato-dados article:nth-child(3) {
+    border-color: var(--turquesa);
+}
+
+.contato-dados h2 {
+    font-size: 1.4rem;
+    margin: 0.25rem 0;
+}
+
+.contato-rotulo {
+    color: var(--vermelho);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.mapa-falso {
+    align-items: center;
+    background: linear-gradient(135deg, var(--tinta), var(--cobalto) 55%, var(--vermelho));
+    border-radius: 0.7rem;
+    color: #fff;
+    display: grid;
+    font-size: 2rem;
+    font-weight: 800;
+    min-height: 20rem;
+    overflow: hidden;
+    place-items: center;
+    position: relative;
+    text-align: center;
+}
+
+.mapa-falso::before,
+.mapa-falso::after {
+    border: 1px solid #ffffff55;
+    border-radius: 50%;
+    content: '';
+    height: 25rem;
+    position: absolute;
+    width: 25rem;
+}
+
+.mapa-falso::before {
+    transform: translate(-35%, -30%);
+}
+
+.mapa-falso::after {
+    transform: translate(35%, 30%);
+}
+
+.mapa-simbolo {
+    height: auto;
+    left: 50%;
+    opacity: 0.92;
+    position: absolute;
+    top: 1.75rem;
+    transform: translateX(-50%);
+    width: 4.5rem;
+}
+
+.mapa-falso i {
+    color: var(--acafrao);
+    font-size: 4rem;
+    font-style: normal;
+    position: absolute;
+}
+
+.contato-mapa > p {
+    color: var(--cinza-texto);
+    margin-top: 0.8rem;
+}
+

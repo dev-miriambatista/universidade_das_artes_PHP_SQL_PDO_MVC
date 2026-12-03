@@ -1,0 +1,124 @@
+/* Botões, alertas, tipografia e componentes compartilhados. */
+
+/* ================================================================
+   3. Componentes compartilhados
+   ================================================================ */
+
+.botao {
+    background: var(--cobalto);
+    border: 0;
+    border-radius: 999px;
+    color: #fff;
+    cursor: pointer;
+    display: inline-block;
+    font: inherit;
+    font-weight: 600;
+    padding: 0.85rem 1.6rem;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background: var(--tinta);
+}
+
+.botao-secundario {
+    background: var(--cinza-superficie);
+    color: var(--tinta);
+}
+
+.botao-secundario:hover {
+    background: var(--linha);
+}
+
+.botao-perigo {
+    background: var(--vermelho);
+    border-radius: 999px;
+    color: #fff;
+    padding: 0.65rem 1rem;
+}
+
+.botao-perigo:hover {
+    background: var(--tinta);
+}
+
+.acoes {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.25rem;
+}
+
+.acoes form {
+    margin: 0;
+}
+
+.sobretitulo {
+    color: var(--vermelho);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.alerta {
+    border: 1px solid var(--linha);
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+}
+
+.alerta-sucesso {
+    background: var(--turquesa-claro);
+    border-color: var(--turquesa);
+}
+
+.alerta-erro {
+    background: var(--vermelho-claro);
+    border-color: var(--vermelho);
+}
+
+.alerta ul {
+    list-style: disc;
+    margin-top: 0.35rem;
+    padding-left: 1.25rem;
+}
+
+.pagina-intro {
+    padding-block: 2.6rem;
+}
+
+.pagina-intro h1 {
+    font-size: clamp(2rem, 4vw, 3.45rem);
+    line-height: 1.08;
+    margin: 0.4rem 0 0.85rem;
+    max-width: 25ch;
+}
+
+.pagina-intro > p:last-child {
+    font-size: 1.05rem;
+    max-width: 62ch;
+}
+
+.pagina-intro-listagem {
+    padding-block: 0.3rem;
+}
+
+.pagina-intro-listagem h1 {
+    font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+    line-height: 0.95;
+    margin: 0.15rem 0 0.2rem;
+}
+
+.pagina-intro-listagem > p:last-child {
+    font-size: 0.72rem;
+    line-height: 1.15;
+    max-width: 100ch;
+}
+
+.link-secao {
+    display: inline-block;
+    font-weight: 600;
+    margin-top: 2rem;
+}
+

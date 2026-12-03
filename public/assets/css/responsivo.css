@@ -1,0 +1,123 @@
+/* Ajustes responsivos compartilhados pelas views. */
+
+/* ================================================================
+   10. Responsividade
+   ================================================================ */
+
+@media (max-width: 50rem) {
+    .topo {
+        align-items: flex-start;
+    }
+
+    .topo nav {
+        width: 100%;
+    }
+
+    .topo ul {
+        flex-wrap: wrap;
+        gap: 0.7rem 1rem;
+    }
+
+    .busca-global {
+        width: 100%;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-block: 3rem;
+    }
+
+    .hero h1 {
+        font-size: clamp(3.1rem, 11vw, 4.8rem);
+        max-width: 12ch;
+    }
+
+    .hero-logo {
+        justify-self: start;
+        max-width: 16rem;
+    }
+
+    .cabecalho-secao {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .formulario-grid,
+    .admin-cards,
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pizza-layout {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .pizza {
+        flex-basis: 8rem;
+        height: 8rem;
+        width: 8rem;
+    }
+
+    .pizza::after {
+        inset: 1.6rem;
+    }
+
+    .curso-detalhado,
+    .curso-detalhado:nth-child(even) {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-cursos-detalhada {
+        grid-template-columns: 1fr;
+    }
+
+    .professor-card {
+        grid-template-columns: 1fr;
+    }
+
+    .professor-card img {
+        height: 6rem;
+        min-height: 0;
+    }
+
+    .curso-detalhado:nth-child(even) img {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .sobre-colunas,
+    .contato-grid,
+    .admissao-duas-colunas,
+    .formulario-ingresso {
+        grid-template-columns: 1fr;
+    }
+
+    .valores-grid,
+    .datas-vestibular,
+    .professores-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 34rem) {
+    .valores-grid,
+    .datas-vestibular,
+    .professores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .busca-card {
+        gap: 0.75rem;
+        grid-template-columns: 5.25rem 1fr;
+    }
+
+    .busca-card img {
+        height: 6.25rem;
+        width: 5.25rem;
+    }
+}

@@ -1,0 +1,194 @@
+/* Variáveis, reset, cabeçalho, navegação e rodapé. */
+
+:root {
+    --tinta: #1c2350;
+    --papel: #fffdf9;
+    --cobalto: #1f5bb5;
+    --cobalto-claro: #dbe6f6;
+    --acafrao: #f0a830;
+    --dourado-claro: #fdf1d8;
+    --vermelho: #c8262c;
+    --vermelho-claro: #fbe6e5;
+    --roxo: #6a2c8c;
+    --roxo-claro: #f0e6f5;
+    --turquesa: #2a9e9e;
+    --turquesa-claro: #e2f4f3;
+    --coral: #e8684f;
+    --linha: #e6e0e8;
+    --cinza-texto: #4f5275;
+    --cinza-superficie: #f4f0f6;
+    --sombra-suave: #1c235014;
+}
+
+/* ================================================================
+   1. Base, reset e elementos globais
+   ================================================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background: var(--papel);
+    color: var(--tinta);
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--cobalto);
+    outline-offset: 3px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+section,
+.topo,
+.rodape {
+    padding-inline: max(1.25rem, calc((100% - 70rem) / 2));
+}
+
+h2 {
+    font-size: 2rem;
+    letter-spacing: -0.01em;
+    margin-bottom: 2rem;
+}
+
+/* ================================================================
+   2. Cabeçalho, navegação e rodapé
+   ================================================================ */
+
+.topo {
+    align-items: center;
+    background: rgba(255, 253, 249, 0.96);
+    border-bottom: 4px solid transparent;
+    border-image: linear-gradient(90deg, var(--vermelho), var(--coral), var(--acafrao), var(--turquesa), var(--cobalto), var(--roxo)) 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    padding-block: 1.25rem;
+}
+
+.marca {
+    align-items: center;
+    display: flex;
+    font-size: 1.1rem;
+    font-weight: 800;
+    gap: 0.6rem;
+    text-decoration: none;
+}
+
+.marca img {
+    height: 40px;
+    width: 40px;
+}
+
+.topo ul {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.topo ul a {
+    text-decoration: none;
+}
+
+.topo ul a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.busca-global {
+    align-items: center;
+    display: flex;
+    gap: 0.4rem;
+    min-width: min(18rem, 100%);
+}
+
+.busca-global input {
+    background: #fff;
+    border: 1px solid var(--linha);
+    border-radius: 999px;
+    color: var(--tinta);
+    font: inherit;
+    min-width: 0;
+    padding: 0.55rem 0.9rem;
+    width: 100%;
+}
+
+.busca-global input:focus {
+    border-color: var(--cobalto);
+    outline: 3px solid var(--cobalto-claro);
+}
+
+.busca-global button {
+    background: var(--cobalto);
+    border: 0;
+    border-radius: 999px;
+    color: #fff;
+    cursor: pointer;
+    flex: 0 0 auto;
+    font: inherit;
+    font-weight: 700;
+    padding: 0.58rem 0.95rem;
+}
+
+.busca-global button:hover {
+    background: var(--tinta);
+}
+
+.visualmente-oculto {
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+.rodape {
+    align-items: center;
+    background: var(--tinta);
+    color: var(--papel);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    padding-block: 2rem;
+}
+
+.rodape a {
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    color: var(--acafrao);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.rodape-simbolo {
+    height: 56px;
+    width: 56px;
+}
+
+.rodape > p {
+    flex: 1 1 18rem;
+}
+
+.rodape ul {
+    display: flex;
+    gap: 1.25rem;
+}
+

@@ -1,0 +1,6 @@
+digraph G { rankdir=LR; node [shape=box,style="rounded,filled",fillcolor="#f1e9ff",fontname="Arial"]; A[label="Formulário GET/POST"]; B[label="public/index.php
+whitelist de rotas"]; C[label="Controller
+filter_input + validação"]; D[label="CSRF válido?",shape=diamond,fillcolor="#fff1c7"]; E[label="Model
+PDO prepare/bindValue/execute"]; F[label="MySQL
+PK/FK/UNIQUE/CHECK"]; G[label="View
+htmlspecialchars"]; A->B->C->D; D->E[label="sim"]; D->G[label="não: erro"]; E->F->G; }

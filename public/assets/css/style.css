@@ -1,0 +1,16 @@
+/*
+ * Agregador principal de estilos.
+ *
+ * Os estilos foram separados por área/view para facilitar a manutenção.
+ * Mantenha este arquivo como o único linkado pelo cabeçalho da aplicação.
+ */
+
+@import url("base.css");
+@import url("componentes.css");
+@import url("inicio.css");
+@import url("cursos.css");
+@import url("admissao-formularios.css");
+@import url("professores-contato.css");
+@import url("administracao.css");
+@import url("busca.css");
+@import url("responsivo.css");
